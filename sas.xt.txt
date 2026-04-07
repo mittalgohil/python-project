@@ -1,0 +1,35 @@
+
+Ho: Earn 1 = Earn 2 
+H1: Earn 1 > Earn 2 
+Level Of Significance = 0.05 
+t Test 
+The TTEST Procedure
+why my sas software give me this answer
+Difference: Earn1 - Earn2
+N Mean Std Dev Std Err Minimum Maximum
+10 1.0300 0.9453 0.2989 -1.3100 2.2300 
+
+Mean 95% CL Mean Std Dev 95% CL Std Dev
+1.0300 0.3538 1.7062 0.9453 0.6502 1.7258 
+
+DF t Value Pr > |t|
+9 3.45 0.0073 
+
+co  	Earn1	Earn2
+1	9.44	8.57
+2	2.89	4.2
+3	5.34	3.5
+4	3.97	2.7
+5	2.48	1.05
+6	3.6	2.74
+7	2.62	1.89
+8	4.07	3.05
+9	6.19	3.96
+10	3.6	2.24
+
+
+
+
+Bondtype PropotionIncorrect 
+1	0.065
+2	0.11

@@ -1,0 +1,106 @@
+"In the  of a bustling city, amidst the towering skyscrapers and bustling streets, lies a quaint little café. Its exterior is adorned with ivy creeping up the brick walls, while the aroma of freshly brewed coffee fills the air. 
+Inside, patrons chatter animatedly, their laughter blending with the soft jazz playing in the background. 
+Baristas clad in aprons craft intricate designs atop steaming cappuccinos, while the pastry chef adds the final touches to a decadent chocolate cake. Each table tells a story of its own, adorned with books, laptops, and handwritten notes. 
+It's a sanctuary in the chaos, a haven where time seems to slow down, and worries melt away with each sip of coffee."
+
+
+https://passel2.unl.edu/view/lesson/9beaa382bf7e/8
+
+
+dani assignment:
+
+
+Certainly, let's go through each sub-question and provide the calculations:
+
+**Q2A1)** The appropriate data set in frequency distribution form:
+
+| BondType | Error | Count |
+|----------|-------|-------|
+| 1        | 0     | 374   |
+| 1        | 1     | 26    |
+| 2        | 0     | 356   |
+| 2        | 1     | 44    |
+
+**Q2A2)** Sample proportions of incorrectly processed applications:
+
+For Taxable Bond: \( \text{Proportion} = \frac{26}{400} = 0.065 \)
+
+For Cash ISA: \( \text{Proportion} = \frac{44}{400} = 0.11 \)
+
+**Q2A3)** The sample proportions suggest that the error rate in processing applications is higher for the Cash ISA (11%) compared to the Taxable Bond (6.5%).
+
+**Q2B1)** To test the true proportions of incorrectly processed applications for each bond type, we use a two-sample z-test for proportions.
+
+The formula for the z-test statistic for comparing two proportions is:
+
+\[ z = \frac{(p_1 - p_2)}{\sqrt{p(1-p)(\frac{1}{n_1}+\frac{1}{n_2})}} \]
+
+where:
+- \( p_1 \) and \( p_2 \) are the sample proportions of errors for the two bond types.
+- \( n_1 \) and \( n_2 \) are the sample sizes for the two bond types.
+- \( p \) is the pooled sample proportion, calculated as \( \frac{x_1 + x_2}{n_1 + n_2} \).
+
+**Q2B2)** After calculating the z-test statistic, we compare it to the critical value from the standard normal distribution at the desired significance level (typically 0.05 for a 95% confidence level). If the calculated z-test statistic exceeds the critical value, we reject the null hypothesis, suggesting that there is a significant difference in error rates between the two bond types.
+
+**Q2C1)** If the null hypothesis is rejected, we can estimate the difference between the true proportions of incorrectly processed applications for the two bond types and calculate a 95% confidence interval for this difference.
+
+The formula for the confidence interval for the difference in proportions is:
+
+\[ (\hat{p}_1 - \hat{p}_2) \pm z^* \sqrt{\frac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \frac{\hat{p}_2(1-\hat{p}_2)}{n_2}} \]
+
+where \( z^* \) is the critical value from the standard normal distribution corresponding to the desired confidence level.
+
+**Q2C2)** Interpretation of the confidence interval involves determining whether it includes zero. If zero is not included, it suggests that there is a statistically significant difference between the error rates of the two bond types.
+
+
+To investigate whether the mean share earnings in the sector have declined from the preceding to the current year, you can perform a paired samples t-test using the data provided. Here are the steps to conduct the analysis:
+
+1. Calculate the difference between "Earn2" (current year earnings) and "Earn1" (preceding year earnings) for each company.
+2. Use these differences to conduct a paired samples t-test.
+3. Set up the null and alternative hypotheses:
+
+   Null Hypothesis (H0): Mean difference in share earnings between current and preceding year is zero (no change).
+   
+   Alternative Hypothesis (H1): Mean difference in share earnings between current and preceding year is less than zero (decline in earnings).
+
+4. Choose a significance level (alpha level), typically 0.05.
+5. Analyze the data using statistical software like SAS, R, or Python to conduct the paired samples t-test.
+6. Interpret the results and make a conclusion based on the p-value obtained.
+
+Here's how you can conduct this analysis in SAS:
+
+```sas
+data earnings;
+input Obs Co Earn1 Earn2;
+datalines;
+1 1 9.44 8.57
+2 2 2.89 4.20
+3 3 5.34 3.50
+4 4 3.97 2.70
+5 5 2.48 1.05
+6 6 3.60 2.74
+7 7 2.62 1.89
+8 8 4.07 3.05
+9 9 6.19 3.96
+10 10 3.60 2.24
+;
+
+/* Calculate the difference between Earn2 and Earn1 */
+data earnings_diff;
+set earnings;
+Diff = Earn2 - Earn1;
+run;
+
+/* Perform paired samples t-test */
+proc ttest data=earnings_diff sides=L;
+var Diff;
+run;
+```
+
+In the output, look for the p-value associated with the paired t-test. If the p-value is less than your chosen significance level (e.g., 0.05), you would reject the null hypothesis and conclude that there is evidence to suggest a decline in mean share earnings from the preceding year to the current year in the sector. Otherwise, if the p-value is greater than the significance level, you would fail to reject the null hypothesis.
+
+To provide you with the exact answer, I would need to run the code in a SAS environment, which is not available in this platform. However, I can guide you on how to interpret the results once you run the code in SAS:
+
+After running the provided SAS code, you should look for the p-value associated with the paired t-test in the output. If the p-value is less than your chosen significance level (e.g., 0.05), you would reject the null hypothesis and conclude that there is evidence to suggest a decline in mean share earnings from the preceding year to the current year in the sector.
+
+If you're unable to run the code yourself, you may need to seek assistance from someone who has access to SAS or consider using another statistical software like R or Python to conduct the analysis. If you provide the data in a format that can be easily copied and pasted into R or Python, I can assist you with running the analysis in one of those languages. Let me know if you'd like to proceed in that direction!
